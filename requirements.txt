@@ -1,0 +1,28 @@
+# Personal Loan Prediction Project
+# Machine Learning Pipeline Requirements
+
+# Data Processing & Analysis
+pandas>=1.3.0
+numpy>=1.21.0
+
+# Machine Learning & Algorithms
+scikit-learn>=1.0.0
+mlxtend>=0.20.0
+
+# Visualization
+matplotlib>=3.4.0
+seaborn>=0.11.0
+
+# Model Serialization & Deployment
+joblib>=1.1.0
+
+# Jupyter Notebook Support (Optional)
+jupyter>=1.0.0
+notebook>=6.0.0
+ipython>=7.0.0
+
+# Data Format Support
+openpyxl>=3.7.0  # For Excel file reading
+
+# Additional Utilities
+scipy>=1.7.0
